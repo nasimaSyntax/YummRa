@@ -1601,7 +1601,7 @@ margin-top: 87px;
 #foodSearch i {
     filter: invert(1);
     transition: 0.3s;
-    font-size: 1.2rem;
+    font-size: 1.1rem;
 }
 #foodSearch img:hover {
     transform: scale(1.1);
@@ -1752,7 +1752,7 @@ margin-top: 87px;
     padding: 6px;
 }
 #foodMenu .food-img .food-heart {
-    right: 5%;
+    right: -6px;
     top: 5%;
     width: 40px;
     height: 40px;

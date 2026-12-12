@@ -60,15 +60,15 @@ function loadMenuFood(category = "all") {
                      <img src="${Food.image}" alt="${Food.name}" class="foodImg">
                      <span class="food-cost">${Food.cost} &euro;</span>
                      <span class="food-heart">
-                        <img src="../icons/heart.png" class="foodHeart">
+                        <i class="fa-regular fa-heart foodHeart"></i>
                      </span>
                  </div>
                  <div class="food-info">
                      <h3 class="head-three">${Food.name}</h3>
                      <p>${Food.details}</p>
                      <div class="food-btns">
-                        <button type="button" data-id="${Food.id}" class="food-order">Order now<img src="icons/arrow.png"></button>
-                        <button type="button" data-id="${Food.id}" class="food-add"><img src="icons/add.png"></button>
+                        <button type="button" data-id="${Food.id}" class="food-order">Order now <i class="fa-solid fa-angle-right"></i></button>
+                        <button type="button" data-id="${Food.id}" class="food-add"><i class="fa-solid fa-cart-shopping"></i></button>
                      </div>
                  </div>
               </div>
@@ -515,7 +515,7 @@ function renderFood(fav) {
                             <img src="${f.img}" alt="${f.name}" width="250px">
                             <div class="fav-discount">15% OFF</div>
                             <span>
-                              <img src="../Icons/fdfd (1).png" class="redbul">
+                              <i class="fa-solid fa-heart redbul"></i>
                             </span>
                         </div>
                         <div class="fav-food-info">
@@ -532,7 +532,7 @@ function renderFood(fav) {
                             <div class="fav-cost">
                                 <del>35$</del>
                                 <ins>${f.price}</ins>
-                                <button id="fav-more-btn" type="button" data-id="${f.id}"><img src="../Icons/arrow-right.png" width="28px"></button>
+                                <button id="fav-more-btn" type="button" data-id="${f.id}"><i class="fa-solid fa-arrow-right"></i></button>
                             </div>
                         </div>
                        </div>

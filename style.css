@@ -141,9 +141,8 @@ header .down-navbar .order {
     margin-right: 0.1em;
     margin-top: -1.4em;
 }
-header .down-navbar .order img {
-    filter: invert(1);
-    margin-left: 3px;
+header .down-navbar .order i {
+    margin-left: 8px;
 }
 header .down-navbar .order button {
     width: 160px;
@@ -259,6 +258,7 @@ header .down-navbar .order button:hover {
     color: var(--orange);
     font-weight: 600;
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: center;
 }
@@ -266,9 +266,9 @@ header .down-navbar .order button:hover {
     background-color: var(--orange);
     color: var(--smoke);
 }
-.hero .hero-texts .hero-btns img {
-    filter: brightness(0) invert(1);
-    margin-left: 5px;
+.hero .hero-texts .hero-btns i {
+    margin-left: 10px;
+    font-size: 1rem;
 }
 
 /* HTML: <div class="inverted-radius"></div> */
@@ -1598,9 +1598,10 @@ margin-top: 87px;
     cursor: pointer;
     margin-right: 1em;
 }
-#foodSearch img {
+#foodSearch i {
     filter: invert(1);
     transition: 0.3s;
+    font-size: 1.2rem;
 }
 #foodSearch img:hover {
     transform: scale(1.1);
@@ -1648,10 +1649,11 @@ margin-top: 87px;
     cursor: pointer;
     font-size: 1.1em;
 }
-#foodMenu .menu-search #foodGift img {
-    filter: invert(1);
+#foodMenu .menu-search #foodGift i {
+    color: white;
     transition: 0.3;
-    margin-right: 4px;
+    margin-right: 7px;
+
 }
 #foodMenu .menu-search #foodGift:hover {
     border: 1px solid var(--orange);
@@ -1761,15 +1763,18 @@ margin-top: 87px;
     align-items: center;
     justify-content: center;
      transition: 0.3s;
+     cursor: pointer;
 
 }
-#foodMenu .food-img .food-heart img {
-    width: 23px;
-    height: 23px;
+#foodMenu .food-img .food-heart i {
+    font-size: 1.2rem;
     cursor: pointer;
 }
 #foodMenu .food-img .food-heart:hover {
     transform: scale(1.15);
+}
+#foodMenu .food-img .food-heart:active {
+    background-color: var(--orange);
 }
 #foodMenu .food-img>img {
     border-top-left-radius: 20px;
@@ -1821,8 +1826,8 @@ margin-top: 87px;
     color: var(--orange);
 }
 
-#foodMenu .food-order img {
-    filter: invert(1);
+#foodMenu .food-order i {
+   margin-left: 10px;
 }
 
 #foodMenu .food-add {
@@ -1835,9 +1840,9 @@ margin-top: 87px;
     background-color: rgba(255, 165, 0, 0.3);
 }
 
-#foodMenu .food-add img {
-    filter: invert(1);
-    width: 27px;
+#foodMenu .food-add i {
+    color: var(--orange);
+    font-size: 1.2rem;
 }
 /*shop cart file*/
 #shopCart {
@@ -2029,7 +2034,7 @@ margin-top: 87px;
     padding-bottom: 7px;
 }
 .one-food .image {
-    width: 80px;
+    width: 120px;
     height: 100%;
     position: relative;
     flex-shrink: 0;
@@ -2120,7 +2125,7 @@ margin-top: 87px;
     display: none;
     transition: 0.3s;
     padding: 5px;
-    z-index: 100;
+    z-index: 300;
 }
 .user-sign.show {
     display: block;
@@ -2684,9 +2689,9 @@ margin-top: 87px;
     justify-content: center;
     box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
 }
-.fav-food-img span img {
-    width: 20px;
-    height: 20px;
+.fav-food-img span i {
+    color: rgb(230, 3, 3);
+    font-size: 1.3rem;
 }
 
 .fav-cart .fav-food-info {
@@ -2750,8 +2755,9 @@ margin-top: 87px;
     height: 35px;
     border-radius: 6px;
 }
-.fav-cart .fav-cost #fav-more-btn img {
-    filter: invert(1);
+.fav-cart .fav-cost #fav-more-btn i {
+    font-size: 1.2rem;
+    color: white;
 }
 
 .fav-cart .fav-cost #fav-more-btn:hover {

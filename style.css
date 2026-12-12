@@ -2564,9 +2564,9 @@ margin-top: 87px;
     margin-left: 1em;
     width: 40%;
 }
-.fav-sec-head .fav-img-head img {
-    width: 30px;
-    height: 25px;
+.fav-sec-head .fav-img-head i {
+    color: rgb(238, 6, 6);
+    font-size: 1.5rem;
 }
 .fav-sec-head .fav-img-head h3 {
     font-family: cursive;
